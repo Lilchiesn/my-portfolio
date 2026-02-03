@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Trần Trung Chiến</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Trang chủ</a>
+                <a href="about.html"><i class="fas fa-user"></i> Giới thiệu</a>
+                <a href="contact.html" class="active"><i class="fas fa-envelope"></i> Liên hệ</a>
+                <a href="lantern.html" class="lantern-link"><i class="fas fa-magic"></i> Đèn kéo quân</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="contact-section">
+            <h1><i class="fas fa-envelope"></i> Liên hệ</h1>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Thông tin liên hệ</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Địa chỉ</h3>
+                            <p>Số 123, Đường Âu Cơ, Quận Tân Bình, TP.HCM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Số điện thoại</h3>
+                            <p>+84 0347309128</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>trantrungchien9128@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Website & Mạng xã hội</h3>
+                            <div class="social-contact">
+                                <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lantern-preview">
+                        <h3><i class="fas fa-magic"></i> Đang làm gì?</h3>
+                        <p>Hiện tại tôi đang làm dự án "Đèn kéo quân" với hiệu ứng JavaScript thú vị. Hãy khám phá ngay!</p>
+                        <a href="lantern.html" class="btn lantern-btn">Xem Đèn kéo quân</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h2>Gửi tin nhắn cho tôi</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Họ và tên</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Chủ đề</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Nội dung tin nhắn</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn submit-btn">Gửi tin nhắn</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
